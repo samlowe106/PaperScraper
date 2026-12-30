@@ -8,7 +8,7 @@ readme = "README.md"
 license = "AGPL-3.0-or-later"
 dependencies = [
     "httpx>=0.29.0,<0.30",
-    "python-dotenv>=1.2.4",
+    "python-dotenv>=1.2.5",
     "asyncpraw>=8.0.3",
     "aiofiles>=24.1.0",
 ]
@@ -22,7 +22,7 @@ dev = [
     "vcrpy>=9.4.2",
     "pytest-recording>=0.15.0,<0.16",
     "pytest-asyncio>=1.5.0",
-    "coverage>=7.18.0",
+    "coverage>=7.18.1",
     "pytest-cov>=7.1.0",
     "pytest-timeout>=2.3.0",
     "ty>=0.0.114",
